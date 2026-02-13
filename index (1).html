@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sivasankar A S — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">S<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#languages">Languages</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#education" class="mobile-link">Education</a></li>
+      <li><a href="#languages" class="mobile-link">Languages</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO: Full-screen -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text" aria-hidden="true">SIVA</div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="mono">&lt;hello world /&gt;</span>
+      </p>
+      <h1 class="hero-name">
+        <span class="line" data-delay="0">Sivasankar</span>
+        <span class="line accent-red" data-delay="150">A S</span>
+      </h1>
+      <p class="hero-role">
+        Student <span class="separator">—</span> Developer <span class="separator">—</span> Creator
+      </p>
+      <div class="hero-cta">
+        <a href="#about" class="btn btn-primary">Explore</a>
+        <a href="mailto:sivaaaaaaa21@gmail.com" class="btn btn-outline">Contact me</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span class="mono">scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-tag tag-tl">CSE Student</div>
+    <div class="hero-tag tag-br">Toc H Institute</div>
+  </section>
+
+  <!-- ABOUT: Split Layout -->
+  <section class="about" id="about">
+    <div class="about-left">
+      <div class="section-label"><span class="mono">01</span> About</div>
+      <h2 class="section-heading">Who I <span class="underline-red">Am</span></h2>
+      <div class="about-avatar">
+        <div class="avatar-ring"></div>
+        <div class="avatar-initials">SA</div>
+      </div>
+    </div>
+    <div class="about-right">
+      <p class="about-bio">
+        I'm <strong>Sivasankar A S</strong>, a passionate Computer Science Engineering student at Toc H Institute. I craft code with curiosity and an eye for detail — building things that are as elegant under the hood as they are above it.
+      </p>
+      <p class="about-bio">
+        From algorithmic problem-solving in <strong>C++</strong> to crafting interfaces in <strong>JavaScript & CSS</strong>, I love the full spectrum of software development.
+      </p>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Languages</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Human Langs</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Curiosity</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS: Skill Cards -->
+  <section class="skills" id="skills">
+    <div class="section-label"><span class="mono">02</span> Skills</div>
+    <h2 class="section-heading">What I <span class="underline-blue">Know</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card" data-skill="C++">
+        <div class="skill-icon"><span class="mono">C++</span></div>
+        <div class="skill-name">C++</div>
+        <div class="skill-desc">Systems programming &amp; algorithmic thinking</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+      </div>
+      <div class="skill-card" data-skill="JavaScript">
+        <div class="skill-icon"><span class="mono">JS</span></div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-desc">Dynamic web applications &amp; interactivity</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+      </div>
+      <div class="skill-card" data-skill="Python">
+        <div class="skill-icon"><span class="mono">PY</span></div>
+        <div class="skill-name">Python</div>
+        <div class="skill-desc">Scripting, automation &amp; data exploration</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+      </div>
+      <div class="skill-card" data-skill="C">
+        <div class="skill-icon"><span class="mono">C</span></div>
+        <div class="skill-name">C</div>
+        <div class="skill-desc">Low-level programming &amp; memory management</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+      </div>
+      <div class="skill-card" data-skill="CSS">
+        <div class="skill-icon"><span class="mono">CSS</span></div>
+        <div class="skill-name">CSS</div>
+        <div class="skill-desc">Styling, animations &amp; responsive layouts</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION: Timeline -->
+  <section class="education" id="education">
+    <div class="section-label"><span class="mono">03</span> Education</div>
+    <h2 class="section-heading">My <span class="underline-red">Journey</span></h2>
+    <div class="timeline">
+      <div class="timeline-item" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-badge">Higher Secondary</span>
+          <h3 class="timeline-title">Higher Secondary Education</h3>
+          <p class="timeline-institution">GHSS Pampakuda</p>
+          <p class="timeline-desc">Completed higher secondary schooling, building a solid foundation in sciences and mathematics.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-side="right">
+        <div class="timeline-dot active"></div>
+        <div class="timeline-card current">
+          <span class="timeline-badge current-badge">Currently Enrolled</span>
+          <h3 class="timeline-title">B.Tech — Computer Science Engineering</h3>
+          <p class="timeline-institution">Toc H Institute of Science &amp; Technology</p>
+          <p class="timeline-desc">Pursuing a rigorous CSE curriculum encompassing algorithms, data structures, software engineering, and modern computing paradigms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES: Bars -->
+  <section class="languages" id="languages">
+    <div class="section-label"><span class="mono">04</span> Languages</div>
+    <h2 class="section-heading">I <span class="underline-blue">Speak</span></h2>
+    <div class="lang-list">
+      <div class="lang-row">
+        <span class="lang-name">Malayalam</span>
+        <div class="lang-bar-wrap">
+          <div class="lang-bar" data-w="100"></div>
+        </div>
+        <span class="lang-level">Native</span>
+      </div>
+      <div class="lang-row">
+        <span class="lang-name">English</span>
+        <div class="lang-bar-wrap">
+          <div class="lang-bar" data-w="90"></div>
+        </div>
+        <span class="lang-level">Fluent</span>
+      </div>
+      <div class="lang-row">
+        <span class="lang-name">Hindi</span>
+        <div class="lang-bar-wrap">
+          <div class="lang-bar" data-w="70"></div>
+        </div>
+        <span class="lang-level">Conversational</span>
+      </div>
+      <div class="lang-row">
+        <span class="lang-name">Tamil</span>
+        <div class="lang-bar-wrap">
+          <div class="lang-bar" data-w="60"></div>
+        </div>
+        <span class="lang-level">Basic</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT: Centered CTA -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="section-label"><span class="mono">05</span> Contact</div>
+      <h2 class="section-heading">Let's <span class="underline-red">Connect</span></h2>
+      <p class="contact-sub">Have an idea, opportunity, or just want to say hi? Drop me a line.</p>
+      <a href="mailto:sivaaaaaaa21@gmail.com" class="contact-email-btn">
+        <span>sivaaaaaaa21@gmail.com</span>
+        <span class="btn-arrow">→</span>
+      </a>
+      <div class="contact-divider"></div>
+      <div class="contact-cards">
+        <a href="mailto:sivaaaaaaa21@gmail.com" class="contact-card" target="_blank" rel="noopener">
+          <div class="contact-card-icon">✉</div>
+          <div class="contact-card-label">Email</div>
+          <div class="contact-card-value">sivaaaaaaa21@gmail.com</div>
+        </a>
+        <div class="contact-card">
+          <div class="contact-card-icon">📍</div>
+          <div class="contact-card-label">Location</div>
+          <div class="contact-card-value">Kerala, India</div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">🎓</div>
+          <div class="contact-card-label">Institution</div>
+          <div class="contact-card-value">Toc H Institute</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span class="mono">© 2025 Sivasankar A S</span>
+    <span class="footer-sep">—</span>
+    <span>Built with passion &amp; code</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
